@@ -1,0 +1,45 @@
+# Sanal ortam
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Otomatik üretilen model ve veri dosyaları
+# (python data_generator.py ve train_model.py ile yeniden üretilir)
+*.pkl
+*.csv
+*.json
+shap_background.csv
+model_metrics.json
+
+# Otomatik üretilen görseller
+*.png
+*.jpg
+*.jpeg
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Rapor dosyaları
+*.docx
+*.pdf
+
+# Log
+*.log

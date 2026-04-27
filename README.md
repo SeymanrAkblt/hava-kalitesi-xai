@@ -2,12 +2,6 @@
 
 > XGBoost + SHAP + Streamlit tabanlı Açıklanabilir Yapay Zeka (XAI) uygulaması
 
-**Ders:** Açıklanabilir Yapay Zeka  
-**Öğrenci:** Şeymanur AKBULUT — 22260810001  
-**Bölüm:** Bilgisayar Mühendisliği  
-**Tarih:** Nisan 2026
-
----
 
 ## 📌 Proje Hakkında
 
